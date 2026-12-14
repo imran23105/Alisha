@@ -6,7 +6,7 @@ import EvidenceCard from "./EvidenceCard";
 
 function formatReportForClipboard(result) {
   const lines = [
-    "HEALTHSAKHI AI — FACT CHECK REPORT",
+    "AROGYA GUARD — FACT CHECK REPORT",
     `Input Type: ${result.inputType || "text"}`,
     `Input Summary: ${result.inputSummary || ""}`,
     "",

@@ -9,7 +9,7 @@ import {
 } from "../components/home";
 
 /**
- * HealthSakhi AI Landing Homepage.
+ * Arogya Guard Landing Homepage.
  */
 export default function HomePage() {
   return (

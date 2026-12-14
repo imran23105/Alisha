@@ -4,11 +4,11 @@ import { Card, PageContainer, SectionHeading } from "../components/common";
 const TERMS_SECTIONS = [
   {
     title: "1. Educational Purpose Only",
-    body: "All content, fact-check summaries, product ingredient notes, nutrition guides, and exercise plans on HealthSakhi AI are provided strictly for general informational and educational purposes.",
+    body: "All content, fact-check summaries, product ingredient notes, nutrition guides, and exercise plans on Arogya Guard are provided strictly for general informational and educational purposes.",
   },
   {
     title: "2. No Medical Diagnosis or Treatment",
-    body: "HealthSakhi AI does not establish a clinician-patient relationship, diagnose conditions, prescribe medications, or replace licensed medical advice. In a medical emergency, contact local emergency services immediately.",
+    body: "Arogya Guard does not establish a clinician-patient relationship, diagnose conditions, prescribe medications, or replace licensed medical advice. In a medical emergency, contact local emergency services immediately.",
   },
   {
     title: "3. Responsible Use & Content Verification",
@@ -27,7 +27,7 @@ export default function TermsPage() {
         eyebrow="Legal & Terms"
         eyebrowIcon={FileText}
         title="Terms and Conditions"
-        description="Guidelines and medical disclaimers governing the use of HealthSakhi AI."
+        description="Guidelines and medical disclaimers governing the use of Arogya Guard."
       />
 
       <div className="mt-10 space-y-5">

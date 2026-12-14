@@ -27,7 +27,7 @@ const FOOTER_COLUMNS = [
   {
     title: "Company & Legal",
     links: [
-      { label: "About HealthSakhi AI", to: "/about" },
+      { label: "About Arogya Guard", to: "/about" },
       { label: "Contact Us", to: "/contact" },
       { label: "Privacy Policy", to: "/privacy-policy" },
       { label: "Terms & Conditions", to: "/terms" },
@@ -52,7 +52,7 @@ export default function Footer() {
               Verify Health Information. Understand Your Health. Live Better.
             </p>
             <p className="max-w-md text-sm leading-relaxed text-slate-300">
-              HealthSakhi AI helps individuals evaluate everyday health claims, understand
+              Arogya Guard helps individuals evaluate everyday health claims, understand
               product ingredients, and organize practical lifestyle habits with clarity.
             </p>
           </div>
@@ -85,7 +85,7 @@ export default function Footer() {
             <ShieldAlert className="mt-0.5 h-4 w-4 shrink-0 text-emerald-300" aria-hidden="true" />
             <p>
               <strong className="font-semibold text-white">Educational Notice:</strong>{" "}
-              HealthSakhi AI provides general health literacy and lifestyle organization tools.
+              Arogya Guard provides general health literacy and lifestyle organization tools.
               It does not provide medical diagnosis, clinical treatment, or emergency care.
               Always consult a qualified healthcare professional regarding personal medical decisions.
             </p>
@@ -93,7 +93,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-8 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 text-xs text-slate-400 sm:flex-row sm:items-center">
-          <p>&copy; {currentYear} HealthSakhi AI. All rights reserved.</p>
+          <p>&copy; {currentYear} Arogya Guard. All rights reserved.</p>
           <div className="flex flex-wrap items-center gap-5">
             <Link to="/privacy-policy" className="transition-colors hover:text-white">
               Privacy Policy

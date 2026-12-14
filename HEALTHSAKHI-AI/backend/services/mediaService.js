@@ -16,7 +16,7 @@ const execFileAsync = promisify(execFile);
 export const extractAudioFromVideo = async (videoPath) => {
   const tempAudioPath = path.join(
     os.tmpdir(),
-    `healthsakhi-audio-${Date.now()}-${crypto.randomBytes(6).toString("hex")}.mp3`
+    `arogya-guard-audio-${Date.now()}-${crypto.randomBytes(6).toString("hex")}.mp3`
   );
 
   try {

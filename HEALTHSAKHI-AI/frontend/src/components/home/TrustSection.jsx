@@ -13,7 +13,7 @@ const TRUST_PRINCIPLES = [
     icon: Stethoscope,
     title: "Clear Clinical Boundaries",
     description:
-      "HealthSakhi AI supports health literacy and daily routines, while explicitly reminding users when professional medical evaluation is needed.",
+      "Arogya Guard supports health literacy and daily routines, while explicitly reminding users when professional medical evaluation is needed.",
   },
   {
     icon: Eye,
@@ -40,7 +40,7 @@ export default function TrustSection() {
           eyebrow="Trust & Transparency"
           eyebrowIcon={Eye}
           title="Designed Around Clarity, Not Clickbait"
-          description="Online health content is often sensationalized or conflicting. HealthSakhi AI prioritizes balanced explanations, clear boundaries, and transparent reasoning."
+          description="Online health content is often sensationalized or conflicting. Arogya Guard prioritizes balanced explanations, clear boundaries, and transparent reasoning."
         />
 
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">

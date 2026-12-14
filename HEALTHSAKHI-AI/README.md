@@ -1,8 +1,8 @@
-# HealthSakhi AI
+# Arogya Guard
 
 AI-powered healthcare information verification and daily lifestyle management platform built on the MERN stack (**MongoDB, Express.js, React 19 + Vite, Node.js**).
 
-> **Educational Disclaimer:** HealthSakhi AI provides evidence-literacy tools, ingredient breakdowns, and wellness habit tracking for informational purposes only. It does not diagnose medical conditions, prescribe treatments or medications, or replace qualified clinical care.
+> **Educational Disclaimer:** Arogya Guard provides evidence-literacy tools, ingredient breakdowns, and wellness habit tracking for informational purposes only. It does not diagnose medical conditions, prescribe treatments or medications, or replace qualified clinical care.
 
 ---
 
@@ -151,7 +151,7 @@ You can deploy automatically via [`render.yaml`](./render.yaml) (Blueprint) or m
 2. [`frontend/vercel.json`](./frontend/vercel.json) configures Vite output (`dist`), SPA fallback rewrites for React Router routes, and security headers automatically.
 3. Configure Vercel Environment Variables:
    - `VITE_API_URL=https://<your-render-service>.onrender.com/api`
-   - `VITE_APP_NAME=HealthSakhi AI`
+   - `VITE_APP_NAME=Arogya Guard`
 4. After deploying Vercel, update Render's `CLIENT_URL` to match the exact Vercel HTTPS origin (`https://...`) without a trailing slash so CORS and CSRF origin checks align.
 
 ---

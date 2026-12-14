@@ -33,7 +33,7 @@ export default function CtaSection() {
             </h2>
 
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-200">
-              Create your HealthSakhi AI account to organize fact-checks, ingredient notes,
+              Create your Arogya Guard account to organize fact-checks, ingredient notes,
               movement plans, and daily wellness reminders in one calm workspace.
             </p>
 

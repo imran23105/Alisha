@@ -20,7 +20,7 @@ if (isCloudinaryConfigured()) {
 /**
  * Stores an uploaded file via Cloudinary when configured, or retains local upload URL.
  */
-export const persistUploadedFile = async (file, folder = "healthsakhi") => {
+export const persistUploadedFile = async (file, folder = "arogya-guard") => {
   if (!file) return null;
 
   if (isCloudinaryConfigured()) {

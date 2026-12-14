@@ -12,7 +12,7 @@ const HERO_PILLARS = [
 ];
 
 /**
- * Homepage Hero section introducing HealthSakhi AI.
+ * Homepage Hero section introducing Arogya Guard.
  */
 export default function HeroSection() {
   return (
@@ -27,7 +27,7 @@ export default function HeroSection() {
             className="space-y-6 lg:col-span-6"
           >
             <Badge variant="primary" icon={ShieldCheck}>
-              HealthSakhi AI Platform
+              Arogya Guard Platform
             </Badge>
 
             <h1 className="text-3xl font-extrabold tracking-tight text-[#102B4E] sm:text-4xl lg:text-[3.125rem] lg:leading-[1.12]">
@@ -35,7 +35,7 @@ export default function HeroSection() {
             </h1>
 
             <p className="max-w-xl text-base leading-relaxed text-[#64748B] sm:text-lg">
-              Verify Health Information. Understand Your Health. Live Better. HealthSakhi AI
+              Verify Health Information. Understand Your Health. Live Better. Arogya Guard
               helps you evaluate everyday wellness claims, decode product labels, and build
               consistent daily habits with transparent, educational guidance.
             </p>

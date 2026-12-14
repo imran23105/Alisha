@@ -13,7 +13,7 @@ import User from "../models/User.js";
 export const seedInitialAdmin = async () => {
   const email = process.env.ADMIN_EMAIL?.trim().toLowerCase();
   const password = process.env.ADMIN_PASSWORD?.trim();
-  const name = process.env.ADMIN_NAME?.trim() || "HealthSakhi Administrator";
+  const name = process.env.ADMIN_NAME?.trim() || "Arogya Guard Administrator";
 
   if (!email || !password) {
     console.error(

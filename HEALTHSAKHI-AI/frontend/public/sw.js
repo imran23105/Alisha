@@ -1,4 +1,4 @@
-/* HealthSakhi AI Service Worker for background-capable reminder notifications */
+/* Arogya Guard Service Worker for background-capable reminder notifications */
 
 self.addEventListener("install", (event) => {
   self.skipWaiting();
@@ -14,13 +14,13 @@ self.addEventListener("push", (event) => {
   try {
     payload = event.data.json();
   } catch {
-    payload = { title: "HealthSakhi AI Reminder", body: event.data.text() };
+    payload = { title: "Arogya Guard Reminder", body: event.data.text() };
   }
 
   event.waitUntil(
-    self.registration.showNotification(payload.title || "HealthSakhi AI Reminder", {
+    self.registration.showNotification(payload.title || "Arogya Guard Reminder", {
       body: payload.body || "Scheduled wellness reminder",
-      tag: payload.tag || "healthsakhi-reminder",
+      tag: payload.tag || "arogya-guard-reminder",
       data: { url: payload.url || "/dashboard/reminders" },
     })
   );

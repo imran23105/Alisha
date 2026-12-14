@@ -53,7 +53,7 @@ export const executeFactCheckPipeline = async ({
       await updateJobStage(existingRecordId, "running_ocr");
       const ocr = await extractTextFromImage(file.path);
       extractedText = ocr.text;
-      mediaUrl = await persistUploadedFile(file, "healthsakhi/fact-checks");
+      mediaUrl = await persistUploadedFile(file, "arogya-guard/fact-checks");
       inputSummary = `${inputType.toUpperCase()} OCR (${file.originalname || "upload"})`;
     } else if (inputType === "video") {
       if (!file) throw new ApiError(400, "Please upload a video file.");
@@ -62,7 +62,7 @@ export const executeFactCheckPipeline = async ({
 
       await updateJobStage(existingRecordId, "transcribing_audio");
       extractedText = await transcribeAudioToText(tempAudioPath);
-      mediaUrl = await persistUploadedFile(file, "healthsakhi/fact-checks");
+      mediaUrl = await persistUploadedFile(file, "arogya-guard/fact-checks");
       inputSummary = `VIDEO (${file.originalname || "upload"})`;
     } else {
       throw new ApiError(400, `Unsupported inputType: ${inputType}`);

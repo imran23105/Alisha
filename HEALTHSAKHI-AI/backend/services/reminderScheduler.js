@@ -51,7 +51,7 @@ export const processDueReminders = async () => {
 
     const delivery = await sendTransactionalEmail({
       to: user.email,
-      subject: `HealthSakhi Reminder: ${rem.title}`,
+      subject: `Arogya Guard Reminder: ${rem.title}`,
       text: [
         `Reminder: ${rem.title}`,
         `Category: ${rem.type}`,
@@ -60,7 +60,7 @@ export const processDueReminders = async () => {
         "",
         rem.type === "medication"
           ? "Note: Follow the exact medication schedule provided by your prescriber or pharmacist."
-          : "HealthSakhi AI Wellness Reminder",
+          : "Arogya Guard Wellness Reminder",
       ]
         .filter(Boolean)
         .join("\n"),

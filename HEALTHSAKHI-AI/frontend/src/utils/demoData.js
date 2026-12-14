@@ -9,7 +9,7 @@ export const DEMO_FACT_CHECK_SAMPLE = {
   inputSummary:
     "Sample Input (Demo Only): Warm lemon water detoxifies the liver, and high-dose vitamin C prevents all viral infections.",
   overallSummary:
-    "CLEARLY LABELLED DEMO RESULT: Demonstrates the HealthSakhi AI report structure when AI credentials are not configured. No live LLM or external citation lookup was executed for this preview.",
+    "CLEARLY LABELLED DEMO RESULT: Demonstrates the Arogya Guard report structure when AI credentials are not configured. No live LLM or external citation lookup was executed for this preview.",
   sourcesQueried: ["WHO", "ICMR", "MoHFW", "NICE", "PubMed", "Cochrane"],
   sourcesRetrieved: [],
   classifications: ["Partially Supported", "Misleading or Potentially Harmful"],

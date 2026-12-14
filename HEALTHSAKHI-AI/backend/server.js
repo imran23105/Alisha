@@ -87,7 +87,7 @@ app.get("/api/health-check", (req, res) => {
   res.status(200).json({
     success: true,
     status: "ok",
-    service: "HealthSakhi AI Backend",
+    service: "Arogya Guard Backend",
     environment: process.env.NODE_ENV || "development",
     timestamp: new Date().toISOString(),
     uptimeSeconds: Math.round(process.uptime()),
@@ -127,7 +127,7 @@ const startServer = async () => {
   startReminderScheduler();
   app.listen(PORT, () => {
     logger.info(
-      `HealthSakhi AI backend running on http://localhost:${PORT} (${process.env.NODE_ENV || "development"})`
+      `Arogya Guard backend running on http://localhost:${PORT} (${process.env.NODE_ENV || "development"})`
     );
   });
 };

@@ -70,7 +70,7 @@ export const CORE_FEATURES = [
 ];
 
 /**
- * Six core HealthSakhi AI feature cards section.
+ * Six core Arogya Guard feature cards section.
  */
 export default function FeaturesSection() {
   return (

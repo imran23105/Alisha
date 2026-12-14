@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 
 /**
- * Brand logo mark and wordmark for HealthSakhi AI.
+ * Brand logo mark and wordmark for Arogya Guard.
  */
 export default function BrandLogo({
   to = "/",
@@ -50,7 +50,7 @@ export default function BrandLogo({
             isLight ? "text-white" : "text-[#102B4E]"
           }`}
         >
-          HealthSakhi <span className={isLight ? "text-emerald-300" : "text-[#16A36A]"}>AI</span>
+          Arogya <span className={isLight ? "text-emerald-300" : "text-[#16A36A]"}>Guard</span>
         </span>
         {showTagline && (
           <span
@@ -71,7 +71,7 @@ export default function BrandLogo({
     <Link
       to={to}
       className="inline-flex items-center rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#16A36A] focus-visible:ring-offset-2"
-      aria-label="HealthSakhi AI Home"
+      aria-label="Arogya Guard Home"
     >
       {content}
     </Link>

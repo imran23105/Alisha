@@ -39,7 +39,7 @@ export const extractTextFromPublicUrl = async (rawUrl) => {
       redirect: "follow",
       signal: AbortSignal.timeout(10000),
       headers: {
-        "User-Agent": "HealthSakhiAI-FactCheckBot/1.0 (+educational-health-literacy)",
+        "User-Agent": "ArogyaGuard-FactCheckBot/1.0 (+educational-health-literacy)",
         Accept: "text/html, text/plain;q=0.9",
       },
     });

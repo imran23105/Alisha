@@ -56,7 +56,7 @@ export default function ContactPage() {
     setSubmitting(true);
     try {
       await submitContactForm(parsed.data);
-      notify.success("Message sent", "Thank you for contacting HealthSakhi AI.");
+      notify.success("Message sent", "Thank you for contacting Arogya Guard.");
       setName("");
       setEmail("");
       setMessage("");
@@ -74,7 +74,7 @@ export default function ContactPage() {
       <SectionHeading
         eyebrow="Contact"
         eyebrowIcon={Mail}
-        title="Get in Touch With HealthSakhi AI"
+        title="Get in Touch With Arogya Guard"
         description="Have a question about our educational resources or platform design? Send us a message below."
       />
 

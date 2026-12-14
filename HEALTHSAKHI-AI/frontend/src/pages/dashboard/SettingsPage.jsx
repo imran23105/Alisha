@@ -189,7 +189,7 @@ export default function SettingsPage() {
         isOpen={deleteModalOpen}
         onClose={() => setDeleteModalOpen(false)}
         title="Confirm Account Deletion"
-        description="Enter your password to permanently delete your HealthSakhi AI account."
+        description="Enter your password to permanently delete your Arogya Guard account."
       >
         <form onSubmit={handleDeleteAccount} className="space-y-4">
           <Input

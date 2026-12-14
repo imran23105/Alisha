@@ -24,7 +24,7 @@ export default function HealthToolsPage() {
         eyebrow="Health Tools"
         eyebrowIcon={Sparkles}
         title="Core Health & Lifestyle Modules"
-        description="Explore the six integrated tools across the HealthSakhi AI platform. Sign in to access your saved history, routines, and personalized dashboard."
+        description="Explore the six integrated tools across the Arogya Guard platform. Sign in to access your saved history, routines, and personalized dashboard."
       />
 
       <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">

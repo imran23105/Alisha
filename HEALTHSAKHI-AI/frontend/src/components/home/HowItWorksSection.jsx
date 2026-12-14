@@ -15,7 +15,7 @@ const STEPS = [
     icon: Layers,
     title: "Review Structured Evidence Context",
     description:
-      "HealthSakhi AI organizes the claim against established health knowledge, separating well-supported practices from myths or missing context.",
+      "Arogya Guard organizes the claim against established health knowledge, separating well-supported practices from myths or missing context.",
   },
   {
     step: "03",

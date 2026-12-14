@@ -14,7 +14,7 @@ export default function DashboardLayout() {
     const match = DASHBOARD_NAV_ITEMS.find((item) =>
       item.end ? pathname === item.to : pathname.startsWith(item.to)
     );
-    return match?.label || "HealthSakhi Workspace";
+    return match?.label || "Arogya Guard Workspace";
   }, [pathname]);
 
   return (

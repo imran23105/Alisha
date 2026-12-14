@@ -53,8 +53,8 @@ export const analyzeProduct = asyncHandler(async (req, res) => {
   }
 
   const [labelImageUrl, productPhotoUrl] = await Promise.all([
-    labelFile ? persistUploadedFile(labelFile, "healthsakhi/products") : Promise.resolve(undefined),
-    photoFile ? persistUploadedFile(photoFile, "healthsakhi/products") : Promise.resolve(undefined),
+    labelFile ? persistUploadedFile(labelFile, "arogya-guard/products") : Promise.resolve(undefined),
+    photoFile ? persistUploadedFile(photoFile, "arogya-guard/products") : Promise.resolve(undefined),
   ]);
 
   if (!isAiConfigured()) {

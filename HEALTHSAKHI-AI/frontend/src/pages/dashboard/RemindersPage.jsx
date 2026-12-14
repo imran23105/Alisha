@@ -113,7 +113,7 @@ export default function RemindersPage() {
         if (nowMinutes >= targetMinutes && nowMinutes - targetMinutes <= 2) {
           notifiedIdsRef.current.add(key);
           showReminderNotification(
-            `HealthSakhi Reminder: ${rem.title}`,
+            `Arogya Guard Reminder: ${rem.title}`,
             rem.instructions || `Scheduled for ${rem.time}`,
             key
           );
@@ -139,7 +139,7 @@ export default function RemindersPage() {
 
   const handleTestNotification = async () => {
     const sent = await showReminderNotification(
-      "HealthSakhi AI Reminder Test",
+      "Arogya Guard Reminder Test",
       "Your reminder notifications are configured and active.",
       "test-notification"
     );
@@ -369,7 +369,7 @@ export default function RemindersPage() {
               <ShieldAlert className="mt-0.5 h-4 w-4 shrink-0 text-amber-700" aria-hidden="true" />
               <p>
                 <strong>Prescriber Instructions Only:</strong> Medication reminders must
-                follow instructions provided by your clinician or pharmacist. HealthSakhi AI
+                follow instructions provided by your clinician or pharmacist. Arogya Guard
                 never independently prescribes doses.
               </p>
             </div>

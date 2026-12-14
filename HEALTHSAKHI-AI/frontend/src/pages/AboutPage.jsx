@@ -12,7 +12,7 @@ const PILLARS = [
     icon: Stethoscope,
     title: "Respecting Clinical Care",
     description:
-      "HealthSakhi AI complements—never replaces—qualified doctors, pharmacists, and emergency medical services.",
+      "Arogya Guard complements—never replaces—qualified doctors, pharmacists, and emergency medical services.",
   },
   {
     icon: HeartHandshake,
@@ -26,10 +26,10 @@ export default function AboutPage() {
   return (
     <PageContainer className="py-14 sm:py-20">
       <SectionHeading
-        eyebrow="About HealthSakhi AI"
+        eyebrow="About Arogya Guard"
         eyebrowIcon={ShieldCheck}
         title="Verify Health Information. Understand Your Health. Live Better."
-        description="HealthSakhi AI is an educational healthcare information and lifestyle management platform focused on calm, transparent guidance."
+        description="Arogya Guard is an educational healthcare information and lifestyle management platform focused on calm, transparent guidance."
       />
 
       <div className="mt-12 grid gap-6 md:grid-cols-3">
@@ -55,7 +55,7 @@ export default function AboutPage() {
           Educational Support Without Exaggeration
         </h3>
         <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#64748B]">
-          Phase 2 establishes the HealthSakhi AI design system, navigation architecture, and
+          Phase 2 establishes the Arogya Guard design system, navigation architecture, and
           content foundation. Interactive AI verification and personalized account workflows will
           be connected in subsequent phases.
         </p>

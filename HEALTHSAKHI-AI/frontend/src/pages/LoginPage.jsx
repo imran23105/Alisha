@@ -70,7 +70,7 @@ export default function LoginPage() {
             <Badge variant="primary">Member Access</Badge>
             <h1 className="text-2xl font-bold text-[#102B4E]">Welcome Back</h1>
             <p className="text-sm text-[#64748B]">
-              Sign in to access your HealthSakhi AI guidance and wellness routines.
+              Sign in to access your Arogya Guard guidance and wellness routines.
             </p>
           </div>
 
@@ -116,7 +116,7 @@ export default function LoginPage() {
           </form>
 
           <p className="mt-6 text-center text-sm text-[#64748B]">
-            New to HealthSakhi AI?{" "}
+            New to Arogya Guard?{" "}
             <Link
               to="/register"
               className="font-semibold text-[#0C6849] hover:text-[#16A36A] hover:underline"

@@ -37,7 +37,7 @@ export default function HeroVisual() {
             </div>
             <div>
               <p className="text-xs font-semibold tracking-wide text-[#64748B] uppercase">
-                HealthSakhi Workspace
+                Arogya Guard Workspace
               </p>
               <p className="text-sm font-bold text-[#102B4E]">
                 Information &amp; Lifestyle Assistant

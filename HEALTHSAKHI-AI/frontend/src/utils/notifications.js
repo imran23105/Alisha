@@ -5,7 +5,7 @@ export const getNotificationPermission = () =>
   isNotificationSupported() ? Notification.permission : "unsupported";
 
 /**
- * Registers the HealthSakhi AI Service Worker if supported by the browser.
+ * Registers the Arogya Guard Service Worker if supported by the browser.
  */
 export const registerReminderServiceWorker = async () => {
   if (typeof navigator === "undefined" || !("serviceWorker" in navigator)) {
@@ -36,7 +36,7 @@ export const requestBrowserNotificationPermission = async () => {
  * Dispatches a reminder notification via the Service Worker when available,
  * falling back to window.Notification.
  */
-export const showReminderNotification = async (title, body, tag = "healthsakhi-reminder") => {
+export const showReminderNotification = async (title, body, tag = "arogya-guard-reminder") => {
   if (!isNotificationSupported() || Notification.permission !== "granted") {
     return false;
   }

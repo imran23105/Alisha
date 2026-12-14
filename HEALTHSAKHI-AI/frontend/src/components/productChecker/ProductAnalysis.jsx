@@ -6,7 +6,7 @@ import IngredientCard from "./IngredientCard";
 function formatProductReportText(record) {
   const details = record?.analysis?.ingredientDetails || [];
   const lines = [
-    "HEALTHSAKHI AI — PRODUCT & INGREDIENT ANALYSIS REPORT",
+    "AROGYA GUARD — PRODUCT & INGREDIENT ANALYSIS REPORT",
     `Product: ${record.productName} (${record.brand})`,
     `Category: ${record.productType || "Skincare / Consumer Product"}`,
     `Identified Ingredients: ${(record.ingredients || []).join(", ")}`,

@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: healthsakhi-ai-backend
+    name: arogya-guard-backend
     runtime: node
     rootDir: backend
     plan: starter

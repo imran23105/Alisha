@@ -11,7 +11,7 @@ export default function NotFoundPage() {
         <h1 className="mt-4 text-3xl font-bold text-[#102B4E]">Page Not Found</h1>
         <p className="mx-auto mt-2 max-w-md text-sm leading-relaxed text-[#64748B]">
           The page you are looking for does not exist or may have moved. Return to the
-          HealthSakhi AI homepage to continue exploring.
+          Arogya Guard homepage to continue exploring.
         </p>
         <div className="mt-6 flex justify-center">
           <Button to="/" variant="primary" leftIcon={ArrowLeft}>

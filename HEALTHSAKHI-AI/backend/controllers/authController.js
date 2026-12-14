@@ -136,7 +136,7 @@ export const forgotPassword = asyncHandler(async (req, res) => {
   const resetUrl = `${process.env.CLIENT_URL || "http://localhost:5173"}/reset-password?token=${rawToken}`;
   const emailResult = await sendTransactionalEmail({
     to: user.email,
-    subject: "HealthSakhi AI Password Reset",
+    subject: "Arogya Guard Password Reset",
     text: `Reset your password using this link (valid for 1 hour): ${resetUrl}`,
   });
 

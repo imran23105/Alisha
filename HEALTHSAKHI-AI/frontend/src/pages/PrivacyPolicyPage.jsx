@@ -4,7 +4,7 @@ import { Card, PageContainer, SectionHeading } from "../components/common";
 const PRIVACY_SECTIONS = [
   {
     title: "1. Information You Choose to Provide",
-    body: "When you create an account or use wellness planning tools, HealthSakhi AI stores only the profile details, reminders, and saved analysis queries you intentionally submit.",
+    body: "When you create an account or use wellness planning tools, Arogya Guard stores only the profile details, reminders, and saved analysis queries you intentionally submit.",
   },
   {
     title: "2. How Your Data Is Used",
@@ -12,7 +12,7 @@ const PRIVACY_SECTIONS = [
   },
   {
     title: "3. Medical Confidentiality & Limitations",
-    body: "HealthSakhi AI is an educational health literacy platform and is not an emergency or clinical medical record system. Avoid entering sensitive government IDs or emergency health records into general query boxes.",
+    body: "Arogya Guard is an educational health literacy platform and is not an emergency or clinical medical record system. Avoid entering sensitive government IDs or emergency health records into general query boxes.",
   },
   {
     title: "4. Security & Access Controls",
@@ -27,7 +27,7 @@ export default function PrivacyPolicyPage() {
         eyebrow="Legal & Privacy"
         eyebrowIcon={Lock}
         title="Privacy Policy"
-        description="How HealthSakhi AI handles personal preferences, wellness queries, and user privacy."
+        description="How Arogya Guard handles personal preferences, wellness queries, and user privacy."
       />
 
       <div className="mt-10 space-y-5">

@@ -2,7 +2,7 @@ import { Toaster, toast as sonnerToast } from "sonner";
 import { AlertTriangle, CheckCircle2, Info, XCircle } from "lucide-react";
 
 /**
- * Application-wide Sonner toaster configured with HealthSakhi AI surface styling.
+ * Application-wide Sonner toaster configured with Arogya Guard surface styling.
  */
 export function AppToaster() {
   return (
