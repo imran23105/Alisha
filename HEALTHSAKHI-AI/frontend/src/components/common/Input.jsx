@@ -1,4 +1,5 @@
-import { forwardRef, useId } from "react";
+import { forwardRef, useId, useState } from "react";
+import { Eye, EyeOff } from "lucide-react";
 
 const baseInputClasses =
   "w-full rounded-xl border bg-white text-sm text-[#1F2937] placeholder:text-[#64748B]/75 transition-colors duration-200 focus:outline-none focus:ring-2";
@@ -9,7 +10,8 @@ const stateClasses = {
 };
 
 /**
- * Accessible form input component with label, helper text, error messaging, and icon slots.
+ * Accessible form input component with label, helper text, error messaging,
+ * icon slots, and automatic show/hide password toggle for password inputs.
  */
 export const Input = forwardRef(function Input(
   {
@@ -18,6 +20,8 @@ export const Input = forwardRef(function Input(
     error,
     leftIcon: LeftIcon,
     rightIcon: RightIcon,
+    type = "text",
+    allowPasswordToggle = true,
     id,
     required = false,
     className = "",
@@ -29,6 +33,11 @@ export const Input = forwardRef(function Input(
   const generatedId = useId();
   const inputId = id || generatedId;
   const feedbackId = `${inputId}-feedback`;
+  const [showPassword, setShowPassword] = useState(false);
+
+  const isPasswordField = type === "password" && allowPasswordToggle;
+  const resolvedType = isPasswordField ? (showPassword ? "text" : "password") : type;
+  const hasRightSlot = isPasswordField || Boolean(RightIcon);
 
   return (
     <div className={`space-y-1.5 ${containerClassName}`}>
@@ -52,21 +61,38 @@ export const Input = forwardRef(function Input(
         <input
           ref={ref}
           id={inputId}
+          type={resolvedType}
           required={required}
           aria-invalid={Boolean(error)}
           aria-describedby={error || hint ? feedbackId : undefined}
           className={`${baseInputClasses} h-11 ${
             LeftIcon ? "pl-10" : "px-3.5"
-          } ${RightIcon ? "pr-10" : "pr-3.5"} ${
+          } ${hasRightSlot ? "pr-10" : "pr-3.5"} ${
             error ? stateClasses.error : stateClasses.normal
           } disabled:cursor-not-allowed disabled:bg-slate-50 ${className}`}
           {...props}
         />
-        {RightIcon && (
-          <RightIcon
-            className="pointer-events-none absolute top-1/2 right-3.5 h-4 w-4 -translate-y-1/2 text-[#64748B]"
-            aria-hidden="true"
-          />
+        {isPasswordField ? (
+          <button
+            type="button"
+            onClick={() => setShowPassword((prev) => !prev)}
+            aria-label={showPassword ? "Hide password" : "Show password"}
+            aria-pressed={showPassword}
+            className="absolute top-1/2 right-2.5 flex h-7 w-7 -translate-y-1/2 items-center justify-center rounded-lg text-[#64748B] transition-colors hover:bg-slate-100 hover:text-[#102B4E] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#16A36A]"
+          >
+            {showPassword ? (
+              <EyeOff className="h-4 w-4" aria-hidden="true" />
+            ) : (
+              <Eye className="h-4 w-4" aria-hidden="true" />
+            )}
+          </button>
+        ) : (
+          RightIcon && (
+            <RightIcon
+              className="pointer-events-none absolute top-1/2 right-3.5 h-4 w-4 -translate-y-1/2 text-[#64748B]"
+              aria-hidden="true"
+            />
+          )
         )}
       </div>
 
