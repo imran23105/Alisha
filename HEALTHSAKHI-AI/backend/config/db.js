@@ -1,3 +1,4 @@
+import dns from "node:dns";
 import mongoose from "mongoose";
 
 const READY_STATE_LABELS = {
@@ -7,22 +8,37 @@ const READY_STATE_LABELS = {
   3: "disconnecting",
 };
 
+const isSrvDnsError = (error) =>
+  Boolean(error?.message && /querySrv\s+(ECONNREFUSED|ESERVFAIL|ETIMEOUT|EREFUSED)/i.test(error.message));
+
 /**
  * Connects to MongoDB using Mongoose and logs connection state.
- * In development, logs connection failures without crashing so health-check
- * diagnostics remain inspectable when the local database service is stopped.
+ * Includes an automatic DNS fallback for Windows/ISP resolvers that refuse mongodb+srv lookups.
  */
 export const connectDB = async () => {
   const mongoUri = process.env.MONGO_URI || "mongodb://127.0.0.1:27017/healthsakhi_ai";
+  const connectOpts = { serverSelectionTimeoutMS: 8000 };
 
   try {
-    const conn = await mongoose.connect(mongoUri, {
-      serverSelectionTimeoutMS: 5000,
-    });
+    const conn = await mongoose.connect(mongoUri, connectOpts);
     console.log(`MongoDB connected: ${conn.connection.host}/${conn.connection.name}`);
     return true;
   } catch (error) {
-    console.error(`MongoDB connection error: ${error.message}`);
+    if (mongoUri.startsWith("mongodb+srv://") && isSrvDnsError(error)) {
+      console.warn("Atlas SRV DNS lookup refused by system resolver; retrying with public DNS (8.8.8.8, 1.1.1.1)...");
+      try {
+        dns.setDefaultResultOrder?.("ipv4first");
+        dns.setServers(["8.8.8.8", "1.1.1.1"]);
+        const retryConn = await mongoose.connect(mongoUri, connectOpts);
+        console.log(`MongoDB connected: ${retryConn.connection.host}/${retryConn.connection.name}`);
+        return true;
+      } catch (retryError) {
+        console.error(`MongoDB connection error after DNS fallback: ${retryError.message}`);
+      }
+    } else {
+      console.error(`MongoDB connection error: ${error.message}`);
+    }
+
     if (process.env.NODE_ENV === "production") {
       process.exit(1);
     }
